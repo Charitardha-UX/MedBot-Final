@@ -1,0 +1,8 @@
+# Python backend
+MedBot/medbot_env/
+*.pyc
+__pycache__/
+
+# Node frontend
+medbot-app/node_modules/
+medbot-app/.next/
