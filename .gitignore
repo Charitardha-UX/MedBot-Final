@@ -6,3 +6,6 @@ __pycache__/
 # Node frontend
 medbot-app/node_modules/
 medbot-app/.next/
+
+MedBot/.env.txt
+MedBot/medbot_model/
